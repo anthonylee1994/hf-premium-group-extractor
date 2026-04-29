@@ -1,3 +1,5 @@
 allowBuilds:
+    "@nestjs/core": true
     esbuild: true
     puppeteer: true
+    sqlite3: true
